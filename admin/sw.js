@@ -28,7 +28,7 @@ self.addEventListener("push", (event) => {
       tag: message.tag,
       renotify: true,
       icon: "icon-192.png",
-      badge: "icon-192.png",
+      badge: "badge-96.png",
       lang: "cs",
       data: { path: message.path, confirmable },
       actions: confirmable
