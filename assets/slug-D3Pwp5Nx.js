@@ -1,0 +1,1 @@
+var e=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;function t(e,t=1/0){return e.normalize(`NFD`).replace(/[̀-ͯ]/g,``).toLowerCase().replace(/[^a-z0-9]+/g,`-`).replace(/^-+|-+$/g,``).slice(0,t).replace(/-+$/g,``)}function n(e,t,n=1/0){if(!t(e))return e;for(let r=2;;r++){let i=`-${r}`,a=`${e.slice(0,n-i.length).replace(/-+$/g,``)}${i}`;if(!t(a))return a}}export{t as n,n as r,e as t};

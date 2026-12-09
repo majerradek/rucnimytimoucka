@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./slug-D3Pwp5Nx.js";var n=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;function r(e){return n.test(e)}function i(e){try{let t=new URL(e);return t.protocol===`https:`||t.protocol===`http:`}catch{return!1}}function a(t){return e(t)}function o(e,n){return t(a(e)||`typ`,e=>n.includes(e))}export{i as n,o as r,r as t};
