@@ -1,0 +1,1 @@
+import{t as e}from"./use-api-query-DOIUAuCY.js";import{h as t}from"./admin-Bd7JNCAA.js";function n(t){return e(`admin.listDiscounts`,t)}function r(t){return e(`admin.getDiscount`,t?{id:t}:null)}function i(){return t(`admin.saveDiscount`)}function a(){return t(`admin.deleteDiscount`)}function o(){return t(`admin.checkDiscount`)}export{i as a,n as i,a as n,r,o as t};
